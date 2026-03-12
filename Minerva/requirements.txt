@@ -1,0 +1,37 @@
+# Backend dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# RAG and ML
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-core==0.1.10
+chromadb==0.4.18
+
+# Локальные эмбеддинги (опционально — только при embeddings_provider=local)
+# Раскомментируйте, если нужен локальный rubert-tiny2 вместо OpenAI Embeddings API:
+# sentence-transformers==2.2.2
+# torch>=2.0.0
+# transformers>=4.30.0
+
+# Document processing
+python-docx==1.1.0
+pdfplumber==0.10.3
+openpyxl==3.1.2
+PyPDF2==3.0.1
+
+# LLM integrations
+openai>=1.30.0  # OpenAI Assistants API v2 + Yandex GPT compatible API
+httpx==0.25.2
+
+# Frontend
+streamlit==1.29.0
+streamlit-chat==0.1.1
+
+# Utilities
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
